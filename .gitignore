@@ -1,0 +1,9 @@
+node_modules/
+dist/
+example/dist/
+*.tgz
+*.log
+.DS_Store
+.idea/
+.vscode/
+package-lock.json
