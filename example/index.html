@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>react-lens-wall example</title>
+    <style>
+      html, body, #root { height: 100%; margin: 0; }
+      body { background: #0b0a09; color: #f6f1ec; font: 16px/1.4 system-ui, sans-serif; }
+      .page { display: flex; flex-direction: column; height: 100%; }
+      .stage { flex: 1; min-height: 0; }
+      .bar { display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 16px; }
+      .bar strong { margin-right: auto; font-weight: 600; }
+      .bar span { min-width: 72px; text-align: center; font-variant-numeric: tabular-nums; color: #cfc4bb; }
+      .bar button { width: 44px; height: 44px; border: 1px solid #5a4d45; border-radius: 50%; background: none; color: inherit; font-size: 20px; cursor: pointer; }
+      .bar button:disabled { opacity: 0.3; cursor: default; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
