@@ -19,7 +19,7 @@
     "url": "git+https://github.com/minhhung2556/romantic_project_react_lens_wall.git"
   },
   "bugs": "https://github.com/minhhung2556/romantic_project_react_lens_wall/issues",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "author": "Romantic Developer (https://romanticdeveloper.com)",
   "type": "module",
   "sideEffects": false,
